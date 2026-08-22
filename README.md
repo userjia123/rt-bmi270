@@ -48,7 +48,7 @@
 | `PKG_USING_BMI270` | 启用本软件包 | n |
 | `BMI270_USING_SENSOR_FRAMEWORK` | 注册为 sensor 设备 `/dev/acce_bmi` | y |
 | `BMI270_I2C_BUS_NAME` | I2C 总线名 | `"i2c2"` |
-| `BMI270_I2C_ADDR` | 7-bit 地址（SDO=GND: 0x68，SDO=VDDIO: 0x69） | `0x69` |
+| `BMI270_DEVICE_ADDR` | 7-bit 地址（SDO=GND: 0x68，SDO=VDDIO: 0x69） | `0x69` |
 | `BMI270_USING_SAMPLE` | 编译示例程序（MSH: `bmi270_sample`） | n |
 
 ---
@@ -67,7 +67,7 @@ static void imu_thread_entry(void *param)
     bmi270_quat_t  quat;
     bmi270_euler_t euler;
 
-    bmi270_init(&imu, BMI270_I2C_BUS_NAME, BMI270_I2C_ADDR);
+    bmi270_init(&imu, BMI270_I2C_BUS_NAME, BMI270_DEVICE_ADDR);
 
     while (1)
     {
@@ -137,4 +137,4 @@ rt_device_read(dev, 0, &data, 1);
 
 - 维护者
 - 邮箱：mr_sj@2730358497.com
-- 问题反馈：GitHub Issues
+- 问题反馈：[GitHub Issues](https://github.com/userjia123)

@@ -50,7 +50,7 @@ static void bmi270_sample(int argc, char *argv[])
 {
     if (argc >= 2 && rt_strcmp(argv[1], "start") == 0)
     {
-        if (bmi270_init(&imu, BMI270_I2C_BUS_NAME, BMI270_I2C_ADDR) != RT_EOK)
+        if (bmi270_init(&imu, BMI270_I2C_BUS_NAME, BMI270_DEVICE_ADDR) != RT_EOK)
         {
             rt_kprintf("bmi270 init failed\n");
             return;
