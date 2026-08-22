@@ -18,6 +18,14 @@
 #include <stdlib.h>
 #include "bmi270.h"
 
+/* 独立编译回退（未通过 Kconfig 配置时使用，按实际硬件修改） */
+#ifndef BMI270_I2C_BUS_NAME
+#define BMI270_I2C_BUS_NAME           "i2c2"
+#endif
+#ifndef BMI270_DEVICE_ADDR
+#define BMI270_DEVICE_ADDR            0x69
+#endif
+
 static bmi270_t       imu;
 static bmi270_quat_t  g_quat;
 static bmi270_euler_t g_euler;

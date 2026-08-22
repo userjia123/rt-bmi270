@@ -100,6 +100,23 @@ rt_device_read(dev, 0, &data, 1);
 /* data.data.acce.x/y/z 单位 mG */
 ```
 
+### MSH 命令
+
+启用示例程序（`BMI270_USING_SAMPLE=y`）后，MSH 提供以下命令：
+
+```bash
+msh > bmi270_sample start     # 启动姿态解算线程（100Hz 采样）
+msh > bmi270_sample           # 查询当前姿态（四元数 + 欧拉角）
+
+# 输出示例：
+Quaternion: (w=0.5790, x=-0.4250, y=0.5053, z=0.4748)
+Euler: ROLL=-5.5  PITCH=81.4  YAW=72.3 (deg)
+```
+
+![MSH 命令测试截图](figures/msh_demo.jpeg)
+
+![MSH 命令测试动图](figures/msh_demo.gif)
+
 ---
 
 ## 5. API 一览
