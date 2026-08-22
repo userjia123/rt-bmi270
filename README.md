@@ -135,6 +135,6 @@ rt_device_read(dev, 0, &data, 1);
 
 ## 7. 联系方式
 
-- 维护者
+- 维护者：su-jinx
 - 邮箱：mr_sj@2730358497.com
-- 问题反馈：[GitHub Issues](https://github.com/userjia123)
+- 问题反馈：[Gitee Issues](https://gitee.com/su-jinx/rt-bmi270/issues)
