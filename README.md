@@ -153,5 +153,5 @@ Euler: ROLL=-5.5  PITCH=81.4  YAW=72.3 (deg)
 ## 7. 联系方式
 
 - 维护者：su-jinx
-- 邮箱：mr_sj@2730358497.com
+- 邮箱：mr_sj@qq.com
 - 问题反馈：[Gitee Issues](https://gitee.com/su-jinx/rt-bmi270/issues)
