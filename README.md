@@ -37,7 +37,7 @@
 ## 2. 获取方式
 
 - **RT-Thread Studio / menuconfig**：`RT-Thread online packages → peripheral libraries and drivers → sensors drivers → BMI270`
-- **手动**：克隆本仓库到 `packages/` 目录
+- **手动**：在 RT-Thread 工程根目录执行 `git clone https://github.com/userjia123/rt-bmi270.git packages/rt-bmi270`
 
 ---
 
@@ -154,4 +154,4 @@ Euler: ROLL=-5.5  PITCH=81.4  YAW=72.3 (deg)
 
 - 维护者：su-jinx
 - 邮箱：mr_sj@qq.com
-- 问题反馈：[Gitee Issues](https://gitee.com/su-jinx/rt-bmi270/issues)
+- 问题反馈：[GitHub Issues](https://github.com/userjia123/rt-bmi270/issues)
